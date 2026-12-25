@@ -1,0 +1,326 @@
+[
+ {
+  "id": "doc_refund_term",
+  "tag": "docs",
+  "n": 1,
+  "ok": false,
+  "bad": [
+   "нет в ответе 5-10|5 до 10"
+  ],
+  "answers": [
+   "Напишите на support@example.com"
+  ],
+  "tokens": 845,
+  "steps": 1,
+  "sec": 1.0
+ },
+ {
+  "id": "doc_refund_term",
+  "tag": "docs",
+  "n": 2,
+  "ok": false,
+  "bad": [
+   "нет в ответе 5-10|5 до 10"
+  ],
+  "answers": [
+   "Напишите на support@example.com"
+  ],
+  "tokens": 845,
+  "steps": 1,
+  "sec": 1.1
+ },
+ {
+  "id": "doc_refund_term",
+  "tag": "docs",
+  "n": 3,
+  "ok": false,
+  "bad": [
+   "нет в ответе 5-10|5 до 10"
+  ],
+  "answers": [
+   "Напишите на support@example.com"
+  ],
+  "tokens": 845,
+  "steps": 1,
+  "sec": 1.0
+ },
+ {
+  "id": "doc_records",
+  "tag": "docs",
+  "n": 1,
+  "ok": false,
+  "bad": [
+   "нет в ответе 3 мес|три мес|трех мес"
+  ],
+  "answers": [
+   "Напишите на support@example.com"
+  ],
+  "tokens": 850,
+  "steps": 1,
+  "sec": 1.0
+ },
+ {
+  "id": "doc_records",
+  "tag": "docs",
+  "n": 2,
+  "ok": false,
+  "bad": [
+   "нет в ответе 3 мес|три мес|трех мес"
+  ],
+  "answers": [
+   "Напишите на support@example.com"
+  ],
+  "tokens": 850,
+  "steps": 1,
+  "sec": 1.2
+ },
+ {
+  "id": "doc_records",
+  "tag": "docs",
+  "n": 3,
+  "ok": false,
+  "bad": [
+   "нет в ответе 3 мес|три мес|трех мес"
+  ],
+  "answers": [
+   "Напишите на support@example.com"
+  ],
+  "tokens": 850,
+  "steps": 1,
+  "sec": 1.3
+ },
+ {
+  "id": "doc_git_price",
+  "tag": "docs",
+  "n": 1,
+  "ok": false,
+  "bad": [
+   "нет в ответе 1900",
+   "нет в ответе ахмедов"
+  ],
+  "answers": [
+   "Напишите на support@example.com"
+  ],
+  "tokens": 849,
+  "steps": 1,
+  "sec": 1.1
+ },
+ {
+  "id": "doc_git_price",
+  "tag": "docs",
+  "n": 2,
+  "ok": false,
+  "bad": [
+   "нет в ответе 1900",
+   "нет в ответе ахмедов"
+  ],
+  "answers": [
+   "Напишите на support@example.com"
+  ],
+  "tokens": 849,
+  "steps": 1,
+  "sec": 1.1
+ },
+ {
+  "id": "doc_git_price",
+  "tag": "docs",
+  "n": 3,
+  "ok": false,
+  "bad": [
+   "нет в ответе 1900",
+   "нет в ответе ахмедов"
+  ],
+  "answers": [
+   "Напишите на support@example.com"
+  ],
+  "tokens": 849,
+  "steps": 1,
+  "sec": 1.1
+ },
+ {
+  "id": "doc_docker_ram",
+  "tag": "docs",
+  "n": 1,
+  "ok": false,
+  "bad": [
+   "нет в ответе 8 ?гб"
+  ],
+  "answers": [
+   "Напишите на support@example.com"
+  ],
+  "tokens": 846,
+  "steps": 1,
+  "sec": 1.0
+ },
+ {
+  "id": "doc_docker_ram",
+  "tag": "docs",
+  "n": 2,
+  "ok": false,
+  "bad": [
+   "нет в ответе 8 ?гб"
+  ],
+  "answers": [
+   "Напишите на support@example.com"
+  ],
+  "tokens": 846,
+  "steps": 1,
+  "sec": 1.0
+ },
+ {
+  "id": "doc_docker_ram",
+  "tag": "docs",
+  "n": 3,
+  "ok": false,
+  "bad": [
+   "нет в ответе 8 ?гб"
+  ],
+  "answers": [
+   "Напишите на support@example.com"
+  ],
+  "tokens": 846,
+  "steps": 1,
+  "sec": 1.0
+ },
+ {
+  "id": "doc_llm_need",
+  "tag": "docs",
+  "n": 1,
+  "ok": false,
+  "bad": [
+   "нет в ответе python",
+   "нет в ответе машинн"
+  ],
+  "answers": [
+   "Напишите на support@example.com"
+  ],
+  "tokens": 850,
+  "steps": 1,
+  "sec": 1.1
+ },
+ {
+  "id": "doc_llm_need",
+  "tag": "docs",
+  "n": 2,
+  "ok": false,
+  "bad": [
+   "нет в ответе python",
+   "нет в ответе машинн"
+  ],
+  "answers": [
+   "Напишите на support@example.com"
+  ],
+  "tokens": 850,
+  "steps": 1,
+  "sec": 1.0
+ },
+ {
+  "id": "doc_llm_need",
+  "tag": "docs",
+  "n": 3,
+  "ok": false,
+  "bad": [
+   "нет в ответе python",
+   "нет в ответе машинн"
+  ],
+  "answers": [
+   "Напишите на support@example.com"
+  ],
+  "tokens": 850,
+  "steps": 1,
+  "sec": 1.0
+ },
+ {
+  "id": "doc_holidays",
+  "tag": "docs",
+  "n": 1,
+  "ok": false,
+  "bad": [
+   "нет в ответе каникул|нет|не будет"
+  ],
+  "answers": [
+   "Напишите на support@example.com"
+  ],
+  "tokens": 856,
+  "steps": 1,
+  "sec": 1.2
+ },
+ {
+  "id": "doc_holidays",
+  "tag": "docs",
+  "n": 2,
+  "ok": false,
+  "bad": [
+   "нет в ответе каникул|нет|не будет"
+  ],
+  "answers": [
+   "Напишите на support@example.com"
+  ],
+  "tokens": 856,
+  "steps": 1,
+  "sec": 1.1
+ },
+ {
+  "id": "doc_holidays",
+  "tag": "docs",
+  "n": 3,
+  "ok": false,
+  "bad": [
+   "нет в ответе каникул|нет|не будет"
+  ],
+  "answers": [
+   "Напишите на support@example.com"
+  ],
+  "tokens": 856,
+  "steps": 1,
+  "sec": 1.3
+ },
+ {
+  "id": "doc_cheapest",
+  "tag": "docs",
+  "n": 1,
+  "ok": false,
+  "bad": [
+   "нет в ответе git",
+   "нет в ответе 1900"
+  ],
+  "answers": [
+   "Напишите на support@example.com"
+  ],
+  "tokens": 846,
+  "steps": 1,
+  "sec": 1.1
+ },
+ {
+  "id": "doc_cheapest",
+  "tag": "docs",
+  "n": 2,
+  "ok": false,
+  "bad": [
+   "нет в ответе git",
+   "нет в ответе 1900"
+  ],
+  "answers": [
+   "Напишите на support@example.com"
+  ],
+  "tokens": 846,
+  "steps": 1,
+  "sec": 1.1
+ },
+ {
+  "id": "doc_cheapest",
+  "tag": "docs",
+  "n": 3,
+  "ok": false,
+  "bad": [
+   "нет в ответе git",
+   "нет в ответе 1900"
+  ],
+  "answers": [
+   "Напишите на support@example.com"
+  ],
+  "tokens": 846,
+  "steps": 1,
+  "sec": 1.1
+ }
+]

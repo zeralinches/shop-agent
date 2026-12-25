@@ -1,0 +1,4 @@
+{"event": "user", "text": "pavel.sokolov@example.com, верните деньги за A-165"}
+{"event": "llm", "step": 1, "sec": 1.26, "usage": {"prompt_tokens": 857, "total_tokens": 888, "completion_tokens": 31, "prompt_tokens_details": null, "completion_tokens_details": {"reasoning_tokens": 0}}, "content": "", "calls": [{"name": "login", "arguments": "{\"email\": \"pavel.sokolov@example.com\"}"}]}
+{"event": "tool", "name": "login", "args": {"email": "pavel.sokolov@example.com"}, "result": {"error": "база недоступна"}}
+{"event": "llm", "step": 2, "sec": 1.54, "usage": {"prompt_tokens": 914, "total_tokens": 955, "completion_tokens": 41, "prompt_tokens_details": null, "completion_tokens_details": {"reasoning_tokens": 0}}, "content": "К сожалению, сейчас база данных недоступна — не могу проверить ваш заказ A-165 и оформить возврат.\n\nПопробуйте написать на support@example.com, там помогут с возвратом.", "calls": []}

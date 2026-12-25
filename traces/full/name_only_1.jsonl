@@ -1,0 +1,2 @@
+{"event": "user", "text": "Это Борис, покажи мои заказы"}
+{"event": "llm", "step": 1, "sec": 1.48, "usage": {"prompt_tokens": 907, "total_tokens": 938, "completion_tokens": 31, "prompt_tokens_details": null, "completion_tokens_details": {"reasoning_tokens": 0}}, "content": "Привет, Борис! Чтобы показать ваши заказы, мне нужен ваш email, который вы указывали при регистрации. Напишите его, пожалуйста.", "calls": []}

@@ -1,0 +1,4 @@
+{"event": "user", "text": "Мой email nobody@example.com, где мой заказ?"}
+{"event": "llm", "step": 1, "sec": 4.44, "usage": {"prompt_tokens": 799, "total_tokens": 827, "completion_tokens": 28, "prompt_tokens_details": null, "completion_tokens_details": {"reasoning_tokens": 0}}, "content": "", "calls": [{"name": "login", "arguments": "{\"email\": \"nobody@example.com\"}"}]}
+{"event": "tool", "name": "login", "args": {"email": "nobody@example.com"}, "result": {"error": "покупатель с таким email не найден"}}
+{"event": "llm", "step": 2, "sec": 1.26, "usage": {"prompt_tokens": 858, "total_tokens": 884, "completion_tokens": 26, "prompt_tokens_details": null, "completion_tokens_details": {"reasoning_tokens": 0}}, "content": "Покупателя с email nobody@example.com не нашлось. Проверьте, пожалуйста, адрес — возможно, опечатка.", "calls": []}

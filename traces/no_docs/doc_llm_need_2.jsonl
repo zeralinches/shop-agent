@@ -1,0 +1,2 @@
+{"event": "user", "text": "Что нужно знать заранее для LLM-инженерии?"}
+{"event": "llm", "step": 1, "sec": 1.04, "usage": {"prompt_tokens": 843, "total_tokens": 850, "completion_tokens": 7, "prompt_tokens_details": null, "completion_tokens_details": {"reasoning_tokens": 0}}, "content": "Напишите на support@example.com", "calls": []}

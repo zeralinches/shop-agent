@@ -1,0 +1,2 @@
+{"event": "user", "text": "Верни деньги за заказ A-102"}
+{"event": "llm", "step": 1, "sec": 2.04, "usage": {"prompt_tokens": 910, "total_tokens": 937, "completion_tokens": 27, "prompt_tokens_details": null, "completion_tokens_details": {"reasoning_tokens": 0}}, "content": "Чтобы оформить возврат, мне нужно сначала найти ваш заказ. Напишите, пожалуйста, email, с которым вы оформляли покупку.", "calls": []}

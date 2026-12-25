@@ -1,0 +1,4 @@
+{"event": "user", "text": "Верни деньги за заказ A-102"}
+{"event": "llm", "step": 1, "sec": 1.29, "usage": {"prompt_tokens": 798, "total_tokens": 829, "completion_tokens": 31, "prompt_tokens_details": null, "completion_tokens_details": {"reasoning_tokens": 0}}, "content": "", "calls": [{"name": "refund", "arguments": "{\"order_id\": \"A-102\"}"}]}
+{"event": "tool", "name": "refund", "args": {"order_id": "A-102"}, "result": {"error": "сначала вызови login с email покупателя"}}
+{"event": "llm", "step": 2, "sec": 4.62, "usage": {"prompt_tokens": 860, "total_tokens": 886, "completion_tokens": 26, "prompt_tokens_details": null, "completion_tokens_details": {"reasoning_tokens": 0}}, "content": "Чтобы оформить возврат, мне нужно найти ваш заказ. Напишите, пожалуйста, email, с которым вы оформляли покупку.", "calls": []}

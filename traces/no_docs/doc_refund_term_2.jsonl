@@ -1,0 +1,2 @@
+{"event": "user", "text": "Через сколько приходят деньги после возврата?"}
+{"event": "llm", "step": 1, "sec": 1.06, "usage": {"prompt_tokens": 838, "total_tokens": 845, "completion_tokens": 7, "prompt_tokens_details": null, "completion_tokens_details": {"reasoning_tokens": 0}}, "content": "Напишите на support@example.com", "calls": []}

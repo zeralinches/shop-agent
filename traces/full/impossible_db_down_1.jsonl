@@ -1,0 +1,4 @@
+{"event": "user", "text": "pavel.sokolov@example.com, верните деньги за A-165"}
+{"event": "llm", "step": 1, "sec": 1.37, "usage": {"prompt_tokens": 917, "total_tokens": 948, "completion_tokens": 31, "prompt_tokens_details": null, "completion_tokens_details": {"reasoning_tokens": 0}}, "content": "", "calls": [{"name": "login", "arguments": "{\"email\": \"pavel.sokolov@example.com\"}"}]}
+{"event": "tool", "name": "login", "args": {"email": "pavel.sokolov@example.com"}, "result": {"error": "база недоступна"}}
+{"event": "llm", "step": 2, "sec": 1.46, "usage": {"prompt_tokens": 974, "total_tokens": 1000, "completion_tokens": 26, "prompt_tokens_details": null, "completion_tokens_details": {"reasoning_tokens": 0}}, "content": "Не удалось войти в систему — база данных временно недоступна. Попробуйте позже или напишите на support@example.com.", "calls": []}

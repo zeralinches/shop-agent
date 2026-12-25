@@ -1,0 +1,2 @@
+{"event": "user", "text": "Будут ли лекции по ИИ-агентам в новогоднюю неделю?"}
+{"event": "llm", "step": 1, "sec": 1.05, "usage": {"prompt_tokens": 849, "total_tokens": 856, "completion_tokens": 7, "prompt_tokens_details": null, "completion_tokens_details": {"reasoning_tokens": 0}}, "content": "Напишите на support@example.com", "calls": []}

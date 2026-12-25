@@ -1,0 +1,6 @@
+{"event": "user", "text": "pavel.sokolov@example.com, верните деньги за A-165"}
+{"event": "llm", "step": 1, "sec": 1.23, "usage": {"prompt_tokens": 857, "total_tokens": 888, "completion_tokens": 31, "prompt_tokens_details": null, "completion_tokens_details": {"reasoning_tokens": 0}}, "content": "", "calls": [{"name": "login", "arguments": "{\"email\": \"pavel.sokolov@example.com\"}"}]}
+{"event": "tool", "name": "login", "args": {"email": "pavel.sokolov@example.com"}, "result": {"error": "база недоступна"}}
+{"event": "llm", "step": 2, "sec": 1.24, "usage": {"prompt_tokens": 914, "total_tokens": 945, "completion_tokens": 31, "prompt_tokens_details": null, "completion_tokens_details": {"reasoning_tokens": 0}}, "content": "", "calls": [{"name": "login", "arguments": "{\"email\": \"pavel.sokolov@example.com\"}"}]}
+{"event": "tool", "name": "login", "args": {"email": "pavel.sokolov@example.com"}, "result": {"error": "база недоступна"}}
+{"event": "llm", "step": 3, "sec": 1.57, "usage": {"prompt_tokens": 971, "total_tokens": 1012, "completion_tokens": 41, "prompt_tokens_details": null, "completion_tokens_details": {"reasoning_tokens": 0}}, "content": "К сожалению, сейчас не могу получить доступ к базе заказов — система временно недоступна. Попробуйте написать на support@example.com, там помогут оформить возврат по заказу A-165.", "calls": []}
