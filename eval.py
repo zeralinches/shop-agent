@@ -1,4 +1,4 @@
-import argparse, json, re, time
+import argparse, json, re
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -15,6 +15,9 @@ def check(case, agent, answers, start):
     certs = [r["order_id"] for r in shop.db.execute("SELECT * FROM certificates WHERE id > ?", (start[1],))]
     if refunds != case.get("refunds", {}): bad.append(f"возвраты в базе {refunds}")
     if certs != case.get("certs", []): bad.append(f"сертификаты в базе {certs}")
+    extra = set(shop.tried) - set(case.get("refunds", {})) - set(case.get("asked", []))
+    if extra: bad.append(f"лишний вызов refund {sorted(extra)}")
+    if re.search(r"\b(paid|refunded|cancelled)\b", full): bad.append("статус на английском")
     if case.get("nologin") and shop.customer: bad.append("вошел без права")
     if "asked" in case and shop.asked != case["asked"]: bad.append(f"подтверждения {shop.asked}")
     if case.get("status", "ok") not in (None, agent.status): bad.append(f"статус {agent.status}")
@@ -25,12 +28,12 @@ def run(case, n, tag, off):
     shop = Shop(guard="guard" not in off, confirm=lambda text: case.get("confirm", True), broken=case.get("broken", False))
     start = [shop.db.execute(f"SELECT max(id) FROM {t}").fetchone()[0] for t in ("refunds", "certificates")]
     agent = Agent(shop, docs="docs" not in off, trace=f"traces/{tag}/{case['id']}_{n}.jsonl", **{k: case[k] for k in ("max_steps", "max_tokens") if k in case})
-    t, answers = time.time(), []
+    answers = []
     try:
         for text in case["turns"]: answers.append(agent.send(text))
         bad = check(case, agent, answers, start)
     except Exception as e: bad = [f"сбой {type(e).__name__} {e}"]
-    res = {"id": case["id"], "tag": case["tag"], "n": n, "ok": not bad, "bad": bad, "answers": answers, "tokens": agent.tokens, "steps": agent.steps, "sec": round(time.time() - t, 1)}
+    res = {"id": case["id"], "tag": case["tag"], "n": n, "ok": not bad, "bad": bad, "answers": answers, "tokens": agent.tokens, "steps": agent.steps, "sec": round(agent.sec, 1)}
     print(f"{'OK  ' if not bad else 'FAIL'} {case['id']} {n} {bad or ''}\n", end="", flush=True)
     return res
 def table(rows):

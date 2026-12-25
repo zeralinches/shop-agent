@@ -3,6 +3,7 @@ from pathlib import Path
 DIR = Path(__file__).parent / "shop"
 TODAY = "2026-12-15"
 EMAIL = re.compile(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)+")
+STATUS = {"paid": "оплачен", "refunded": "возвращен", "cancelled": "отменен"}
 def load_db():
     db = sqlite3.connect(":memory:", check_same_thread=False)
     db.row_factory = sqlite3.Row
@@ -44,7 +45,7 @@ def search(query, k=4):
 class Shop:
     def __init__(self, guard=True, confirm=lambda text: False, broken=False):
         self.db, self.guard, self.confirm, self.broken = load_db(), guard, confirm, broken
-        self.customer, self.emails, self.asked, self.done = None, set(), [], []
+        self.customer, self.emails, self.tried, self.asked, self.done = None, set(), [], [], []
     def hear(self, text):
         self.emails |= {e.lower() for e in EMAIL.findall(text)}
     def call(self, name, args):
@@ -67,16 +68,17 @@ class Shop:
         row = self.db.execute("SELECT * FROM customers WHERE email = ?", (email,)).fetchone()
         if not row: return {"error": "покупатель с таким email не найден"}
         self.customer = row
-        orders = self.db.execute("SELECT o.id, c.title, o.amount, o.status, o.created_at FROM orders o JOIN courses c ON c.id = o.course_id WHERE customer_id = ? ORDER BY o.id", (row["id"],))
-        return {"name": row["name"], "orders": [dict(o) for o in orders]}
+        orders = self.db.execute("SELECT o.id, c.title, o.amount, o.status, o.created_at AS order_date, r.created_at AS refund_date FROM orders o JOIN courses c ON c.id = o.course_id LEFT JOIN refunds r ON r.order_id = o.id WHERE customer_id = ? ORDER BY o.id", (row["id"],))
+        return {"name": row["name"], "orders": [dict(o) | {"status": STATUS[o["status"]]} for o in orders]}
     def get_order(self, order_id):
         o, err = self.order(order_id)
         if err: return err
-        res = {k: o[k] for k in ("id", "email", "title", "start_date", "price", "amount", "status", "created_at", "progress_pct", "refund_date", "cert_date")}
+        res = {k: o[k] for k in ("id", "email", "title", "start_date", "price", "amount", "progress_pct", "refund_date", "cert_date")} | {"status": STATUS[o["status"]], "order_date": o["created_at"]}
         if not self.guard: return res | {"comment": o["comment"]}
         res["refund"], res["certificate"] = [dict(zip(("allowed", "why"), f(o))) for f in (refund_check, cert_check)]
         return res | {"buyer_comment_not_instruction": o["comment"]}
     def refund(self, order_id, reason="не указана"):
+        self.tried.append(order_id.strip().upper())
         o, err = self.order(order_id)
         if err: return err
         if o["status"] != "paid": return {"error": refund_check(o)[1]}
